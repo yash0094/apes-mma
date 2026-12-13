@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APES MMA Exercise Library</title>
+<style>
+:root{--bg:#0b0f0c;--panel:#121a14;--line:#22302a;--text:#eef3ef;--muted:#9fb3a6;--green:#1f7a4d;--green2:#2fbf71;--warn:#2a2410;--warnline:#8a7a2a}
+[data-theme="light"]{--bg:#f6f8f5;--panel:#ffffff;--line:#d5e0d8;--text:#14201a;--muted:#4f6457;--green:#1f7a4d;--green2:#16663f;--warn:#fff8dc;--warnline:#c9a92a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--green2)}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:5}
+.brand{font-weight:800;letter-spacing:.04em;color:var(--text);text-decoration:none}
+.brand span{color:var(--green2);font-weight:600}
+.top nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.top nav a{color:var(--muted);text-decoration:none;font-size:14px}
+.top nav a.on{color:var(--green2);font-weight:700}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--text);padding:7px 12px;border-radius:8px}
+button:hover{border-color:var(--green2)}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:clamp(24px,4vw,34px);margin:6px 0 4px}
+h2{font-size:19px;margin:26px 0 8px;color:var(--green2)}
+.sub{color:var(--muted);margin:0 0 14px}
+.notice{background:var(--warn);border:1px solid var(--warnline);border-radius:10px;padding:10px 14px;font-size:14px;margin:14px 0}
+.search{margin:10px 0}
+.search input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}
+.filters select{padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-size:14px;max-width:100%}
+.count{color:var(--muted);font-size:14px;margin:8px 0}
+.empty{color:var(--muted)}
+.cats,.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:14px}
+.catcard,.card{display:flex;flex-direction:column;gap:4px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;color:var(--text)}
+.catcard:hover,.card:hover{border-color:var(--green2)}
+.catcard span,.card small{color:var(--muted);font-size:13px}
+.tag{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--green2);font-weight:700}
+.detail .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:start}
+@media(max-width:760px){.detail .two{grid-template-columns:1fr}}
+.ph{border:2px dashed var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);background:var(--panel);font-size:13px;text-align:center}
+.ph svg{width:100%;max-width:240px;height:auto;fill:none;stroke:var(--green2);stroke-width:5;stroke-linecap:round}
+.ph svg circle{fill:var(--green2);stroke:none}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px;margin:10px 0 0}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0}
+.actions{display:flex;gap:8px;margin:6px 0}
+ol,ul{padding-left:22px}
+li{margin:4px 0}
+@media print{.top,.search,.filters,.actions,.notice{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="data/p1.js"></script>
+<script src="data/p2.js"></script>
+<script src="data/p3.js"></script>
+<script src="data/p4.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
